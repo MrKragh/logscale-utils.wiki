@@ -1,19 +1,6 @@
 # Description
-
-# Parameters
-ip field (string) no ip.country specify the field containing the country code.
-
-# Output
-country_name field string Return the country name, can me remad afterwards.
-
-# Example
-`iplocation(ip) | $logscale/utils:country()`
-
-`iplocation(src_ip) | $logscale/utils:country(ip=src_ip.country)`
-
-# Description
  
-Enriches the country code from `ipLocation()` with country name, by using ISO XYZ.
+Enriches the country code from `ipLocation()` with country name, by using [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2).
 
 # Parameters
 
